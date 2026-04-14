@@ -1,17 +1,24 @@
-# skycast_flutter
+# SkyCast Flutter
 
-A new Flutter project.
+Flutter remake of the original React SkyCast weather app, built for CSCI 322.
 
-## Getting Started
+**Best viewed on desktop.**
 
-This project is a starting point for a Flutter application.
+## Live Site
+https://skycast-8a934.web.app/
 
-A few resources to get you started if this is your first Flutter project:
+## Pages
+- Home: current weather for Missoula, MT
+- Search: look up any city worldwide
+- Saved Locations: bookmark and revisit cities
+- About: project info
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Built With
+- Flutter (Web)
+- Firebase Firestore
+- Firebase Anonymous Auth
+- Open-Meteo API (free weather data)
+- Firebase Hosting
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Leo Denver Petersen
