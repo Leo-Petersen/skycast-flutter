@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "skycast-8a934",
+          "appId": "1:982739722079:android:86dfcfe212a6a886bfa0ea",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "skycast-8a934",
+          "configurations": {
+            "android": "1:982739722079:android:86dfcfe212a6a886bfa0ea",
+            "ios": "1:982739722079:ios:eb956a23b28871dfbfa0ea",
+            "macos": "1:982739722079:ios:eb956a23b28871dfbfa0ea",
+            "web": "1:982739722079:web:44fce657bc6d7baabfa0ea",
+            "windows": "1:982739722079:web:215868420f2f4a8bbfa0ea"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

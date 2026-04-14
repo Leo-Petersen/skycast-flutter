@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982739722079",
+    "project_id": "skycast-8a934",
+    "storage_bucket": "skycast-8a934.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982739722079:android:86dfcfe212a6a886bfa0ea",
+        "android_client_info": {
+          "package_name": "com.example.skycast_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHtOhgtLFFrYg-_xQv1x4qWhmYULMTzxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
